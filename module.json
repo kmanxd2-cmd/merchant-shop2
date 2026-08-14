@@ -3,13 +3,15 @@
   "title": "Merchant Shop",
   "description": "Simple NPC merchant shop for Foundry VTT v14 + D&D 5e 5.3.3.",
   "version": "1.0.0",
+  "url": "https://github.com/kmanxd2/merchant-shop",
+  "download": "https://github.com/kmanxd2/merchant-shop/archive/refs/heads/main.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
   },
   "authors": [
     {
-      "name": "ChatGPT"
+      "name": "kmanxd2"
     }
   ],
   "esmodules": [
